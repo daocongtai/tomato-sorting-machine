@@ -1,6 +1,0 @@
-train: D:\Data\Yolo\File_ca_chua\images
-val: D:\Data\Yolo\File_ca_chua\images
-
-nc: 1
-
-names: ["ca chua"]
