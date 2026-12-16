@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Model weights & recorded test runs outside media/
+*.pt
+runs/
+!media/
+!media/**
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
